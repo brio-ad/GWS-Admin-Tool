@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Brio ACP public website. Visual direction adapted from user-supplied composite of two Brio frames; not a pixel-identical reproduction. Full-page desktop 1440px and mobile 390px renders visually inspected.",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../src/App.tsx",
+      "sha256": "f86ba887c9157a09a304fc038182f5067f14698ec3569f0c60a4e6539173ba25"
+    },
+    {
+      "path": "../src/styles.css",
+      "sha256": "cc867105194244cbe95b3bd2570682da13ea85506ab6545b542c934cbd13fb28"
+    },
+    {
+      "path": "../src/main.tsx",
+      "sha256": "55fa4b18084860efc8fe94b3967df6b3629e713ba0b62d60841fc8519c05b67a"
+    },
+    {
+      "path": "../index.html",
+      "sha256": "fe52469d8dff2fd6b4ed5fe15ae1782eeec925db741c16fbecc9dd8afd2b8b5e"
+    },
+    {
+      "path": "../public/favicon.svg",
+      "sha256": "5ec13d64a219e0a57556e1665e6cacf3fe671fc6e540e69651e0e1fbf994c938"
+    },
+    {
+      "path": "../package-lock.json",
+      "sha256": "4da8b7786f9100fc91642ef175ba185e4e40e36019757a39a3927ca52d9494ea"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop",
+      "kind": "visual"
+    },
+    {
+      "id": "mobile",
+      "kind": "visual"
+    },
+    {
+      "id": "enquiry",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop",
+      "status": "pass",
+      "state": "Initial home page, all sections",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome / Playwright",
+        "width": 1440,
+        "height": 1000
+      },
+      "observed": "Centered hero, detailed product preview, charcoal philosophy/workflow sections, yellow emphasis, feature illustrations, contact form and footer follow supplied visual direction. All sections rendered.",
+      "artifacts": [
+        {
+          "path": "desktop.png",
+          "kind": "image",
+          "sha256": "afd4c97fc8baeebee83eb1c465b462f63dd0ea47bab5afd545666f6d29dd86af"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "status": "pass",
+      "state": "Initial home page after mobile menu open and anchor navigation",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome / Playwright",
+        "width": 390,
+        "height": 844
+      },
+      "observed": "Navigation collapses, content and features stack, contact form stays within viewport. No horizontal document overflow at 360, 390, 768, 1024, or 1440 pixels.",
+      "artifacts": [
+        {
+          "path": "mobile.png",
+          "kind": "image",
+          "sha256": "9d9db05a6de8cfa001af2663bd36e6bbe53db96751630fa05028259b137b08c7"
+        }
+      ]
+    },
+    {
+      "id": "enquiry",
+      "status": "pass",
+      "state": "Enquiry ready, explicitly not sent",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome / Playwright",
+        "width": 1440,
+        "height": 1000
+      },
+      "observed": "Native required/email validation rejects invalid input. Corrected enquiry presents a download. Edit restores entered values. No server submission is implied.",
+      "steps": [
+        "Submit empty form: blocked",
+        "Enter invalid email: blocked",
+        "Correct email and complete required fields",
+        "Prepare enquiry: local ready state",
+        "Download generated text file",
+        "Edit details: values retained"
+      ],
+      "artifacts": [
+        {
+          "path": "enquiry-ready.png",
+          "kind": "image",
+          "sha256": "cc25c409de7d8ac2b4330b1002876c2ea1bc513ae48412c3334c86832484faa5"
+        }
+      ]
+    }
+  ],
+  "additionalChecks": [
+    "Search matching employee",
+    "Search no matches and clear filters",
+    "Filter Engineering department",
+    "Select employee and preview signatures",
+    "Employee details and dialog Escape dismissal",
+    "Feature dialog and close button",
+    "FAQ disclosure",
+    "Mobile menu opens and closes on navigation",
+    "Reduced motion disables smooth scrolling",
+    "No browser page errors",
+    "TypeScript and Vite production build passes"
+  ],
+  "unresolved": [],
+  "productionLimitations": [
+    "Authenticated ACP app is not supplied or connected",
+    "Enquiries are prepared locally, not delivered",
+    "Production legal content and service details require owner-provided content"
+  ]
+}

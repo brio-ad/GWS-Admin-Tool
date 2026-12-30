@@ -1,0 +1,3 @@
+import {chromium} from 'playwright';
+const b=await chromium.launch({channel:'chrome'});
+try {const p=await b.newPage();for(const width of [1440,390]){await p.setViewportSize({width,height:900});for(const route of ['/','/features#signatures']){await p.goto('http://127.0.0.1:5180'+route);await p.locator('h1').waitFor();await p.evaluate(()=>document.fonts.ready);console.log(width,route,await p.locator('h1').innerText(),await p.evaluate(()=>[document.documentElement.scrollWidth,getComputedStyle(document.body).fontFamily]));await p.screenshot({path:'artifacts/'+(route==='/'?'home':'features')+'-'+width+'.png'});}}}finally{await b.close()}

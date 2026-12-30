@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 940" role="img" aria-labelledby="title desc">
+  <title id="title">Secure documents illustration</title>
+  <desc id="desc">Three layered documents with a green shield and check badge.</desc>
+  <defs>
+    <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M96 0H0V96" fill="none" stroke="#eef0f2" stroke-width="1.5"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#c8ced4" flood-opacity=".28"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#c8ced4" flood-opacity=".3"/>
+    </filter>
+  </defs>
+
+  <rect width="1672" height="940" fill="#fdfcfb"/>
+  <rect width="1672" height="940" fill="url(#grid)"/>
+
+  <!-- Rear sheets -->
+  <g filter="url(#shadow)">
+    <path d="M472 342 555 258h270l92 92v366c0 18-14 32-32 32H505c-18 0-33-14-33-32Z" fill="#fafbfc"/>
+    <path d="M472 342h64c18 0 32-14 32-32v-52" fill="#f0f2f4"/>
+    <path d="M1097 350 1188 258h270l83 84v374c0 18-14 32-32 32h-381c-18 0-32-14-32-32Z" fill="#fafbfc"/>
+    <path d="M1097 350h59c18 0 32-14 32-32v-60" fill="#f0f2f4"/>
+  </g>
+
+  <!-- Rear document lines -->
+  <g fill="#e8ebee">
+    <rect x="535" y="416" width="280" height="22" rx="11"/>
+    <rect x="535" y="478" width="300" height="22" rx="11"/>
+    <rect x="535" y="540" width="285" height="22" rx="11"/>
+    <rect x="1115" y="422" width="280" height="22" rx="11"/>
+    <rect x="1115" y="484" width="300" height="22" rx="11"/>
+    <rect x="1115" y="546" width="285" height="22" rx="11"/>
+  </g>
+
+  <!-- Front document -->
+  <g filter="url(#shadow)">
+    <path d="M635 180c0-18 14-32 32-32h282l92 92v526c0 18-14 32-32 32H667c-18 0-32-14-32-32Z" fill="#fff"/>
+    <path d="M949 148v60c0 18 14 32 32 32h60Z" fill="#eef0f2"/>
+  </g>
+
+  <g fill="#e8ebee">
+    <rect x="700" y="334" width="278" height="23" rx="11.5"/>
+    <rect x="700" y="406" width="312" height="23" rx="11.5"/>
+    <rect x="700" y="478" width="296" height="23" rx="11.5"/>
+    <rect x="700" y="550" width="182" height="23" rx="11.5"/>
+  </g>
+
+  <!-- Security badge -->
+  <g filter="url(#smallShadow)">
+    <circle cx="835" cy="712" r="91" fill="#35bd4d"/>
+    <path d="M835 653 884 672v45c0 39-25 67-49 80-24-13-49-41-49-80v-45Z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+    <path d="m807 717 20 20 39-42" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

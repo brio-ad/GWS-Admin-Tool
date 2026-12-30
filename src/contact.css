@@ -1,0 +1,62 @@
+.page-contact { --accent:#ffe11e; --button-text:#101010; --accent-hover:#efd100 }
+.contact-title { padding:96px 0 64px; background:radial-gradient(ellipse 65% 95% at 50% 0,#fff8d4,white) }
+.contact-title p { max-width:840px; margin-top:22px; font-size:20px; line-height:1.45; color:#515151; text-wrap:balance }
+.enquiry { display:grid; grid-template-columns:minmax(308px,36fr) minmax(0,64fr); gap:32px; margin-bottom:96px; --inset:24px }
+.enquiry aside {
+  background:linear-gradient(#101010e6, #10101099 22%, #10101026 42%, #101010bd 68%, #101010f5),url('/product/contact-team.jpg') center/cover #202020;
+  border-radius:16px; padding:var(--inset); color:white; --focus:white;
+  display:flex; flex-direction:column; justify-content:space-between; gap:40px;
+}
+.enquiry h2 { padding:0; text-align:left; font-size:26px }
+.enquiry aside h2 { margin-bottom:12px }
+.enquiry aside p { font-size:16px; line-height:1.6; margin:0; max-width:34ch }
+.enquiry aside a { display:flex; align-items:center; min-height:44px; width:fit-content; font-weight:600; font-size:16px; gap:12px }
+.enquiry a:hover,.form-end a { text-decoration:underline; text-underline-offset:4px }
+.enquiry form { min-width:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; background:#fafafa; padding:var(--inset); border-radius:16px }
+.enquiry form > :is(div,fieldset,.message) { grid-column:1/-1 }
+.direct-contact { display:grid; gap:8px }
+.direct-contact svg { width:20px; height:20px; stroke:currentColor; stroke-width:1.7; fill:none; stroke-linejoin:round }
+.direct-contact div { border-top:1px solid #ffffff59; margin-top:16px; padding-top:24px }
+.direct-contact p { font-size:14px; color:#eee }
+.form-intro p { font-size:16px }
+.form-intro p,.handoff p { margin:12px 0 0; color:#515151; line-height:1.5 }
+.enquiry label,.enquiry legend { font:500 14px/1.5 var(--comp-copy); color:#484848 }
+.enquiry :is(input:not([type=checkbox]),textarea,select) {
+  display:block; width:100%; padding:9px 0; min-height:44px; background:transparent; border:0;
+  border-radius:0; border-bottom:1px solid #aaa; font:400 16px/1.5 var(--comp-copy); color:var(--ink); scroll-margin-top:130px;
+}
+.enquiry :is(input,textarea,select):focus-visible { outline:2px solid var(--ink); outline-offset:3px }
+.enquiry textarea { resize:vertical }
+.enquiry fieldset,.enquiry legend { border:0; padding:0; margin:0; min-width:0 }
+.enquiry fieldset label { display:inline-flex; align-items:center; min-height:44px; gap:8px; margin-right:20px; cursor:pointer }
+.enquiry input[type=checkbox] { width:18px; height:18px; margin:0; accent-color:var(--ink) }
+.form-end { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center }
+.enquiry button { cursor:pointer; font-weight:600; border-radius:6px; background:var(--accent); border:0; padding:0 22px; min-height:48px }
+.enquiry button:hover { background:var(--accent-hover) }
+.handoff button { background:white; border:1px solid var(--line); margin-top:10px }
+@media(max-width:900px) {
+  .enquiry { grid-template-columns:minmax(0,1fr); gap:24px; margin-bottom:64px }
+  .enquiry aside { grid-row:2; background-image:linear-gradient(#111b,#111b),url('/product/contact-team.jpg') }
+  .contact-title { padding:64px 0 44px }
+  .contact-title p { font-size:16px }
+}
+@media(max-width:600px) {
+  .enquiry form { grid-template-columns:minmax(0,1fr); gap:24px }
+  .form-end button { width:100% }
+  .enquiry aside { gap:80px }
+  .enquiry h2 { font-size:22px }
+  .enquiry aside a { font-size:15px }
+  .enquiry fieldset label { margin:8px 12px 0 0 }
+}
+
+
+.contact-title { text-align: center; padding-inline: var(--gutter); }
+.contact-title p, .enquiry { margin-inline: auto; }
+.enquiry { width: var(--content-width); }
+.enquiry aside :is(h2,p,a) { color: white; }
+.enquiry label { min-width: 0; }
+.page-contact,
+.page-contact :is(button, input, textarea, select, option, label, a, p, h1, h2, address, small),
+.page-contact ::placeholder { font-family: var(--comp-copy); }
+.enquiry .handoff textarea { margin-block: 12px; }
+.page-contact .site-contact[aria-current] { text-decoration: none; }

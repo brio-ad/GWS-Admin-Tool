@@ -1,0 +1,355 @@
+
+> brio-acp-website@1.0.0 dev
+> vite --host 127.0.0.1 --host 127.0.0.1 --port 5175
+
+
+  VITE v6.4.6  ready in 1042 ms
+
+  ➜  Local:   http://127.0.0.1:5175/
+  ➜  press h + enter to show help
+4:37:40 pm [vite] (client) hmr update /src/App.tsx
+4:40:18 pm [vite] (client) hmr update /src/Guide.tsx
+4:40:18 pm [vite] (client) hmr update /src/App.tsx
+4:40:18 pm [vite] (client) hmr update /src/feature-guide.css
+4:43:51 pm [vite] (client) hmr update /src/feature-guide.css
+4:43:51 pm [vite] (client) hmr update /src/App.tsx
+4:43:51 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:43:51 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx
+4:43:51 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:43:51 pm [vite] (client) page reload src/main.tsx
+4:48:31 pm [vite] (client) hmr update /src/home-comp.css
+4:49:50 pm [vite] (client) hmr update /src/home-comp.css
+4:57:45 pm [vite] (client) hmr update /src/App.tsx
+4:57:45 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:57:45 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx
+4:57:45 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:57:45 pm [vite] (client) page reload src/main.tsx
+4:58:14 pm [vite] (client) hmr update /src/home-comp.css
+4:58:29 pm [vite] (client) hmr update /src/App.tsx
+4:58:30 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:58:30 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx
+4:58:30 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:58:30 pm [vite] (client) page reload src/main.tsx
+4:58:30 pm [vite] (client) hmr update /src/main.tsx
+4:58:30 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:58:31 pm [vite] (client) hmr update /src/Guide.tsx
+4:58:34 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:58:34 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:58:36 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+4:58:36 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:58:39 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+4:58:39 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:58:42 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+4:58:42 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:58:45 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+4:58:45 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:58:56 pm [vite] Internal server error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 8)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+4:58:56 pm [vite] Pre-transform error: Failed to resolve import "./About" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:1:195
+  20 |  import "@fontsource/inter/700.css";
+  21 |  import { Guide } from "./Guide";
+  22 |  import { About } from "./About";
+     |                         ^
+  23 |  import React from "react";
+  24 |  import { createRoot } from "react-dom/client";
+4:59:03 pm [vite] (client) page reload src/About.tsx
+4:59:04 pm [vite] (client) Pre-transform error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+4:59:04 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:08 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:10 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:47 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:48 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:49 pm [vite] Internal server error: Failed to resolve import "./about.css" from "src/About.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx:3:7
+  17 |  import { ArrowUpRight, BriefcaseBusiness, Cloud, Code2, Database, Linkedin, Sparkles } from "lucide-react";
+  18 |  import { Actions, SiteFooter, SiteHeader } from "./App";
+  19 |  import "./about.css";
+     |          ^
+  20 |  const disciplines = [
+  21 |    { icon: BriefcaseBusiness, title: "Digital Workplace", copy: "We connect teams to Google Workspace and Microsoft 365, move email and files, and make adoption easier with thoughtful setup and training." },
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+4:59:53 pm [vite] (client) hmr update /src/main.tsx
+5:08:37 pm [vite] (client) hmr update /src/About.tsx
+5:09:04 pm [vite] (client) hmr update /src/About.tsx
+5:09:07 pm [vite] (client) hmr update /src/about.css
+5:09:12 pm [vite] (client) Pre-transform error: Failed to load url /src/about.css (resolved id: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/about.css) in C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/About.tsx. Does the file exist?
+5:09:40 pm [vite] (client) hmr update /src/about.css
+5:12:01 pm [vite] (client) hmr update /src/About.tsx
+5:12:09 pm [vite] (client) hmr update /src/About.tsx
+5:12:48 pm [vite] (client) hmr update /src/about.css
+5:15:49 pm [vite] (client) hmr update /src/About.tsx
+5:16:47 pm [vite] (client) hmr update /src/about.css
+5:17:21 pm [vite] (client) hmr update /src/About.tsx
+5:17:38 pm [vite] (client) hmr update /src/about.css
+5:20:17 pm [vite] (client) hmr update /src/About.tsx
+5:26:58 pm [vite] (client) hmr update /src/About.tsx

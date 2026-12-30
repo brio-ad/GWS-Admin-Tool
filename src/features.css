@@ -1,0 +1,13 @@
+@media (min-width: 801px) {
+  .features { padding: 120px 0; }
+  .section-intro { width: 869px; margin: 0 auto 88px; }
+  .section-intro h2 { font-family: Lato, Inter, Arial, sans-serif; font-size: 40px; line-height: 48px; font-weight: 700; }
+  .section-intro p { font-family: Lato, Inter, Arial, sans-serif; font-size: 20px; line-height: 24px; font-weight: 500; }
+  .feature-grid { width: 1258px; max-width: calc(100% - 40px); gap: 24px; }
+  .feature { height: 536px; padding: 8px; border-radius: 12px; border-color: rgba(204, 208, 227, .55); display: flex; flex-direction: column; }
+  .feature.wide { height: 465px; }
+  .feature-art { height: 390px; border-radius: 8px; flex: none; }
+  .feature.wide .feature-art { height: 320px; }
+  .feature h3 { font-family: Montserrat, Inter, Arial, sans-serif; font-size: 24px; line-height: 29px; font-weight: 600; margin: 20px 12px 12px; }
+  .feature p { font-family: Montserrat, Inter, Arial, sans-serif; font-size: 16px; line-height: 27px; font-weight: 500; margin: 0 12px; }
+}

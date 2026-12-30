@@ -1,0 +1,13 @@
+/* Final type lock: every route and component uses the same readable UI face. */
+:root,
+body,
+button,
+input,
+select,
+textarea {
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
