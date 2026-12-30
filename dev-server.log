@@ -353,3 +353,185 @@
 5:17:38 pm [vite] (client) hmr update /src/about.css
 5:20:17 pm [vite] (client) hmr update /src/About.tsx
 5:26:58 pm [vite] (client) hmr update /src/About.tsx
+5:30:12 pm [vite] (client) hmr update /src/About.tsx
+5:33:08 pm [vite] (client) hmr update /src/App.tsx
+5:33:08 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:33:08 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+5:33:08 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:33:08 pm [vite] (client) page reload src/main.tsx
+5:33:08 pm [vite] (client) hmr update /src/About.tsx
+5:33:41 pm [vite] (client) hmr update /src/about.css
+5:33:46 pm [vite] (client) hmr update /src/about.css
+5:38:36 pm [vite] (client) hmr update /src/About.tsx
+5:38:45 pm [vite] (client) hmr update /src/about.css
+5:44:06 pm [vite] (client) hmr update /src/About.tsx
+5:44:27 pm [vite] (client) hmr update /src/about.css
+5:44:34 pm [vite] (client) hmr update /src/about.css
+5:45:46 pm [vite] (client) hmr update /src/App.tsx
+5:45:46 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:45:46 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+5:45:46 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:45:46 pm [vite] (client) page reload src/main.tsx
+5:45:55 pm [vite] (client) hmr update /src/home-comp.css
+5:47:29 pm [vite] (client) hmr update /src/About.tsx
+5:49:52 pm [vite] (client) hmr update /src/about.css
+5:52:07 pm [vite] (client) hmr update /src/about.css
+5:53:28 pm [vite] (client) hmr update /src/about.css
+5:53:48 pm [vite] (client) hmr update /src/about.css
+5:56:38 pm [vite] (client) hmr update /src/about.css
+5:56:49 pm [vite] (client) hmr update /src/about.css
+5:58:13 pm [vite] (client) hmr update /src/About.tsx
+5:58:35 pm [vite] (client) hmr update /src/About.tsx
+6:00:46 pm [vite] (client) hmr update /src/about.css
+6:00:57 pm [vite] (client) hmr update /src/about.css
+6:01:13 pm [vite] (client) hmr update /src/about.css
+6:04:37 pm [vite] (client) hmr update /src/App.tsx
+6:04:37 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:04:37 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:04:37 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:04:37 pm [vite] (client) page reload src/main.tsx
+6:04:37 pm [vite] (client) hmr update /src/home-comp.css
+6:06:37 pm [vite] (client) hmr update /src/home-comp.css
+6:06:59 pm [vite] (client) hmr update /src/home-comp.css
+6:15:03 pm [vite] (client) hmr update /src/App.tsx
+6:15:04 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:15:04 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:15:04 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:15:04 pm [vite] (client) page reload src/main.tsx
+6:15:04 pm [vite] (client) hmr update /src/home-comp.css
+6:26:39 pm [vite] (client) hmr update /src/App.tsx
+6:26:39 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:26:39 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:26:39 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:26:39 pm [vite] (client) page reload src/main.tsx
+6:26:39 pm [vite] (client) hmr update /src/home-comp.css
+6:31:24 pm [vite] (client) hmr update /src/App.tsx
+6:31:24 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:24 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:31:25 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:25 pm [vite] (client) page reload src/main.tsx
+6:33:17 pm [vite] (client) hmr update /src/home-comp.css
+6:36:58 pm [vite] (client) hmr update /src/About.tsx
+6:38:02 pm [vite] (client) hmr update /src/about.css
+6:38:12 pm [vite] (client) hmr update /src/About.tsx
+6:40:12 pm [vite] (client) hmr update /src/App.tsx
+6:40:12 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:40:12 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:40:12 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:40:12 pm [vite] (client) page reload src/main.tsx
+6:40:12 pm [vite] (client) hmr update /src/About.tsx
+6:40:13 pm [vite] (client) hmr update /src/about.css
+6:42:09 pm [vite] (client) hmr update /src/App.tsx
+6:42:09 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:42:09 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:42:10 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:42:10 pm [vite] (client) page reload src/main.tsx
+6:42:10 pm [vite] (client) hmr update /src/home-comp.css
+6:43:35 pm [vite] (client) hmr update /src/App.tsx
+6:43:35 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:43:35 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx
+6:43:35 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:43:35 pm [vite] (client) page reload src/main.tsx
+6:43:35 pm [vite] (client) hmr update /src/main.tsx
+6:43:35 pm [vite] Internal server error: Failed to resolve import "./Contact" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:3:24
+  22 |  import { About } from "./About";
+  23 |  import React from "react";
+  24 |  import { Contact } from "./Contact";
+     |                           ^
+  25 |  import { createRoot } from "react-dom/client";
+  26 |  import App from "./App";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 10)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+6:43:36 pm [vite] (client) page reload src/contact.css
+6:43:36 pm [vite] Pre-transform error: Failed to resolve import "./Contact" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:3:24
+  22 |  import { About } from "./About";
+  23 |  import React from "react";
+  24 |  import { Contact } from "./Contact";
+     |                           ^
+  25 |  import { createRoot } from "react-dom/client";
+  26 |  import App from "./App";
+6:43:36 pm [vite] Internal server error: Failed to resolve import "./Contact" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:3:24
+  22 |  import { About } from "./About";
+  23 |  import React from "react";
+  24 |  import { Contact } from "./Contact";
+     |                           ^
+  25 |  import { createRoot } from "react-dom/client";
+  26 |  import App from "./App";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 10)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+6:43:38 pm [vite] (client) page reload public/product/contact-team.jpg
+6:43:39 pm [vite] Pre-transform error: Failed to resolve import "./Contact" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:3:24
+  22 |  import { About } from "./About";
+  23 |  import React from "react";
+  24 |  import { Contact } from "./Contact";
+     |                           ^
+  25 |  import { createRoot } from "react-dom/client";
+  26 |  import App from "./App";
+6:43:39 pm [vite] Internal server error: Failed to resolve import "./Contact" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP Website/src/main.tsx:3:24
+  22 |  import { About } from "./About";
+  23 |  import React from "react";
+  24 |  import { Contact } from "./Contact";
+     |                           ^
+  25 |  import { createRoot } from "react-dom/client";
+  26 |  import App from "./App";
+      at TransformPluginContext._formatLog (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42852:41)
+      at TransformPluginContext.error (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42849:16)
+      at normalizeUrl (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40826:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40945:37
+      at async Promise.all (index 10)
+      at async TransformPluginContext.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:40872:7)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:42647:18)
+      at async loadAndTransform (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:36059:27)
+      at async viteTransformMiddleware (file:///C:/Users/AbdulHaqAdiy/Documents/ChatGPT/ACP%20Website/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:37556:24)
+6:44:08 pm [vite] (client) page reload src/Contact.tsx
+6:45:19 pm [vite] (client) hmr update /src/Contact.tsx
+6:46:19 pm [vite] (client) hmr update /src/contact.css
+6:47:30 pm [vite] (client) hmr update /src/Contact.tsx
+6:49:27 pm [vite] (client) hmr update /src/home-comp.css
+6:50:28 pm [vite] (client) hmr update /src/home-comp.css
+7:01:59 pm [vite] (client) hmr update /src/App.tsx
+7:01:59 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:01:59 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx, /src/Contact.tsx
+7:02:00 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:02:00 pm [vite] (client) page reload src/main.tsx
+7:02:00 pm [vite] (client) hmr update /src/feature-guide.css
+7:02:01 pm [vite] (client) hmr update /src/about.css
+7:02:01 pm [vite] (client) hmr update /src/home-comp.css
+7:03:33 pm [vite] (client) hmr update /src/about.css
+7:10:03 pm [vite] (client) hmr update /src/App.tsx
+7:10:03 pm [vite] (client) hmr invalidate /src/App.tsx Could not Fast Refresh ("featureArt" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:10:03 pm [vite] (client) hmr update /src/main.tsx, /src/Guide.tsx, /src/About.tsx, /src/Contact.tsx
+7:10:03 pm [vite] (client) hmr update /src/home-comp.css
+7:10:04 pm [vite] (client) hmr invalidate /src/main.tsx Could not Fast Refresh ("true" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:10:04 pm [vite] (client) page reload src/main.tsx
+7:25:45 pm [vite] vite.config.ts changed, restarting server...
+7:25:45 pm [vite] server restarted.
+
+  ➜  Local:   http://127.0.0.1:5175/GWS-Admin-Tool/
